@@ -4,7 +4,7 @@
     <img src="https://files.catbox.moe/xcc6mq.png"width="700">
 </p>
  
-<p align="center"> cuddling or any interaction is very much welcome !!
+<p align="center"> transman & voice actor
     
 <p align="center"> I am a fictkin,, so please don't mind dat.
 <p align="center"> please look at my socials ,, they're very important
